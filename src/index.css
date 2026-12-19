@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-navy: #0B2046;
+  --color-brand-red: #E31837;
+  --color-brand-sky: #E0F2FE;
+  --color-brand-sky-dark: #7DD3FC;
+  --color-brand-gold: #D4AF37;
+  --font-sans: 'Inter', sans-serif;
+  --font-heading: 'Montserrat', sans-serif;
+}
+
+@layer base {
+  body {
+    @apply font-sans text-slate-800 bg-white antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading font-bold text-brand-navy;
+  }
+}

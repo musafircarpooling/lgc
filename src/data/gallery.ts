@@ -1,0 +1,36 @@
+export const galleryCategories = [
+  "All",
+  "uPVC Windows",
+  "uPVC Doors",
+  "Aluminium",
+  "Bi-Fold Doors",
+  "Composite Doors",
+  "Repairs",
+  "Extensions & New Build",
+  "Bathrooms & Tiling",
+  "Plaster & Render"
+];
+
+export const galleryItems = [
+  { id: 101, category: "uPVC Windows", title: "Bright Room Skylights", src: "https://images.pexels.com/photos/20111726/pexels-photo-20111726.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940", width: 940, height: 650 },
+  { id: 102, category: "uPVC Windows", title: "Tall Staircase Window", src: "https://images.pexels.com/photos/6345056/pexels-photo-6345056.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940", width: 940, height: 1400 },
+  { id: 103, category: "uPVC Doors", title: "Modern Composite Front Door", src: "https://images.pexels.com/photos/11350641/pexels-photo-11350641.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940", width: 940, height: 1400 },
+  { id: 104, category: "Bi-Fold Doors", title: "Patio Bi-Folds to Garden", src: "https://images.pexels.com/photos/13600836/pexels-photo-13600836.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940", width: 940, height: 626 },
+  { id: 105, category: "Bathrooms & Tiling", title: "Washroom Window Interior", src: "https://images.pexels.com/photos/7746630/pexels-photo-7746630.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940", width: 940, height: 1400 },
+  { id: 106, category: "Extensions & New Build", title: "Hallway Large Window", src: "https://images.pexels.com/photos/13181674/pexels-photo-13181674.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940", width: 940, height: 626 },
+  { id: 1, category: "uPVC Windows", title: "Modern uPVC Casement", src: "https://images.unsplash.com/photo-1503174971373-b1f69850bded?auto=format&fit=crop&q=80&w=800", width: 800, height: 600 },
+  { id: 2, category: "uPVC Windows", title: "Energy Efficient Glazing", src: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=800", width: 800, height: 1000 },
+  { id: 3, category: "uPVC Doors", title: "Secure Front Door", src: "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&q=80&w=800", width: 800, height: 1200 },
+  { id: 4, category: "uPVC Doors", title: "Patio French Doors", src: "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&q=80&w=800", width: 800, height: 600 },
+  { id: 5, category: "Aluminium", title: "Sleek Aluminium Windows", src: "https://images.unsplash.com/photo-1600607686527-6fb886090705?auto=format&fit=crop&q=80&w=800", width: 800, height: 533 },
+  { id: 6, category: "Bi-Fold Doors", title: "Open Plan Living Bi-Folds", src: "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&q=80&w=800", width: 800, height: 1200 },
+  { id: 7, category: "Bi-Fold Doors", title: "Wide Opening Aluminium Bi-Folds", src: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&q=80&w=800", width: 800, height: 533 },
+  { id: 8, category: "Composite Doors", title: "Premium Composite Front Door", src: "https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&q=80&w=800", width: 800, height: 1200 },
+  { id: 9, category: "Repairs", title: "Misted Glass Replacement", src: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=800", width: 800, height: 600 },
+  { id: 10, category: "Extensions & New Build", title: "Modern Rear Extension", src: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&q=80&w=800", width: 800, height: 534 },
+  { id: 11, category: "Extensions & New Build", title: "Spacious Living Extension", src: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&q=80&w=800", width: 800, height: 1200 },
+  { id: 12, category: "Bathrooms & Tiling", title: "Luxury Tiled Bathroom", src: "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&q=80&w=800", width: 800, height: 1200 },
+  { id: 13, category: "Bathrooms & Tiling", title: "Modern Shower Room", src: "https://images.unsplash.com/photo-1604709177227-3977c2756461?auto=format&fit=crop&q=80&w=800", width: 800, height: 533 },
+  { id: 14, category: "Plaster & Render", title: "Smooth Skim Finish", src: "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&q=80&w=800", width: 800, height: 600 },
+  { id: 15, category: "Plaster & Render", title: "K-Rend Exterior", src: "https://images.unsplash.com/photo-1518580665975-f0931536b943?auto=format&fit=crop&q=80&w=800", width: 800, height: 1200 },
+];
